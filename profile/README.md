@@ -15,7 +15,7 @@
 
 ---
 
-**Imora** presta servicios de conserjería, limpieza, mantenimiento, jardinería, piscinas y seguridad a
+**Imora** presta servicios de conserjería, limpieza, mantenimiento, jardinería, piscinas y control de accesos a
 comunidades de propietarios y empresas de Madrid. Para trabajar usa una plataforma propia,
 **«Imora, desarrollado por NextAura»**: un ERP para la oficina, la web pública con portal de clientes y
 dos apps móviles, una para los vecinos y otra para el personal que trabaja en la calle.
